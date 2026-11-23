@@ -34,6 +34,8 @@ export type Member = {
 
 export type Photo = { src: string; alt: string; featured?: boolean };
 export type PhotoGroup = { heading?: string; photos: Photo[] };
+/** `youtubeId` 是 YouTube 網址 `v=` 後面的代碼；`src` 是放在 `public/` 的 MP4。 */
+export type Video = { title: string } & ({ youtubeId: string } | { src: string });
 
 export type Outcome = {
   id: string;
@@ -41,6 +43,7 @@ export type Outcome = {
   title: string;
   host?: Person & { place?: string };
   summary?: string;
+  videos?: Video[];
   /** 沒有 groups 的場次會顯示為「籌備中」卡片。 */
   groups?: PhotoGroup[];
 };
@@ -123,14 +126,14 @@ export const schedule: ScheduleItem[] = [
     location: "高餐大附中 5樓禮堂",
   },
   {
-    date: "09-12月 (待定)",
+    date: "11.27 (五)",
     title: "羽球實作 II：團隊互動與支持關係建立",
     description: "透過分組合作與互動練習，體驗團隊合作與互相支持的歷程。活動後安排交流與反思，討論互動過程中的溝通、支持與合作經驗，強化關係建立能力。",
     outcomeId: "outcome-badminton2",
     speaker: { icon: Users, label: "社群自由練習" },
   },
   {
-    date: "09-12月 (待定)",
+    date: "11.27 (五) 接續羽球實作 II",
     title: "SEL 共學交流與成果發表",
     description: "透過羽球與桌球活動進行成果展現，呈現成員在合作互動、專注投入與情緒調節之學習歷程，深化自我覺察、自我管理與人際關係能力。",
     outcomeId: "outcome-share",
@@ -207,15 +210,19 @@ export const outcomes: Outcome[] = [
   {
     id: "outcome-badminton2",
     icon: Users,
-    title: "09-12月 羽球實作 II",
+    title: "11.27 羽球實作 II",
     host: { icon: Users, label: "社群自由練習" },
     summary: "活動籌備中，敬請期待！透過團隊分組合作練習，體驗互相支持的互動歷程並建立關係。",
+    videos: [
+      { title: "SEL羽球雙打賽共學單與知識分享", youtubeId: "nPieMy2P-QA" },
+      { title: "羽球實作 II 比賽介紹", src: "/badminton_rules_rock.mp4" },
+    ],
   },
   {
     id: "outcome-share",
     icon: Strategy,
-    title: "09-12月 SEL 成果發表",
+    title: "11.27 SEL 成果發表",
     host: { icon: User, label: "黃如昕 召集人" },
-    summary: "活動籌備中，敬請期待！進行羽球與桌球活動成果展現，深化自我覺察與關係建立之學習反思。",
+    summary: "活動籌備中，敬請期待！於羽球實作 II 後接續舉辦，進行羽球與桌球活動成果展現，深化自我覺察與關係建立之學習反思。",
   },
 ];
