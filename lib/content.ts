@@ -217,6 +217,16 @@ export const outcomes: Outcome[] = [
       { title: "SEL羽球雙打賽共學單與知識分享", youtubeId: "nPieMy2P-QA" },
       { title: "羽球實作 II 比賽介紹", src: "/badminton_rules_rock.mp4" },
     ],
+    groups: [
+      {
+        heading: "活動前準備：教師共學單與激勵小語貼紙",
+        photos: [
+          { src: "/1127-photo1.jpg", alt: "SEL羽球雙打賽「神隊友的養成魔法」教師共學單：比賽目標與行動計畫表" },
+          { src: "/1127-photo2.jpg", alt: "教師共學單：若則計畫練習、話語的力量與我的想法與發現" },
+          { src: "/1127-photo3.jpg", alt: "與夥伴交換的激勵小語貼紙" },
+        ],
+      },
+    ],
   },
   {
     id: "outcome-share",
