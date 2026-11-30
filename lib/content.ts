@@ -231,7 +231,7 @@ export const outcomes: Outcome[] = [
         photos: [
           ...photos("1127", 4, 9, "羽球雙打賽成果"),
           { src: "/1127-photo10.jpg", alt: "夥伴展示交換的激勵小語貼紙" },
-          ...photos("1127", 11, 13, "羽球雙打賽成果"),
+          ...photos("1127", 11, 15, "羽球雙打賽成果"),
         ],
       },
     ],
