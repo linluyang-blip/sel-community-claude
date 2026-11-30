@@ -212,7 +212,7 @@ export const outcomes: Outcome[] = [
     icon: Users,
     title: "11.27 羽球實作 II",
     host: { icon: Users, label: "社群自由練習" },
-    summary: "活動籌備中，敬請期待！透過團隊分組合作練習，體驗互相支持的互動歷程並建立關係。",
+    summary: "透過團隊分組合作練習，體驗互相支持的互動歷程並建立關係。",
     videos: [
       { title: "SEL羽球雙打賽共學單與知識分享", youtubeId: "nPieMy2P-QA" },
       { title: "羽球實作 II 比賽介紹", src: "/badminton_rules_rock.mp4" },
@@ -224,6 +224,14 @@ export const outcomes: Outcome[] = [
           { src: "/1127-photo1.jpg", alt: "SEL羽球雙打賽「神隊友的養成魔法」教師共學單：比賽目標與行動計畫表" },
           { src: "/1127-photo2.jpg", alt: "教師共學單：若則計畫練習、話語的力量與我的想法與發現" },
           { src: "/1127-photo3.jpg", alt: "與夥伴交換的激勵小語貼紙" },
+        ],
+      },
+      {
+        heading: "SEL 羽球雙打賽：團隊合作與互相支持",
+        photos: [
+          ...photos("1127", 4, 9, "羽球雙打賽成果"),
+          { src: "/1127-photo10.jpg", alt: "夥伴展示交換的激勵小語貼紙" },
+          ...photos("1127", 11, 13, "羽球雙打賽成果"),
         ],
       },
     ],
