@@ -241,6 +241,16 @@ export const outcomes: Outcome[] = [
     icon: Strategy,
     title: "11.27 SEL 成果發表",
     host: { icon: User, label: "黃如昕 召集人" },
-    summary: "活動籌備中，敬請期待！於羽球實作 II 後接續舉辦，進行羽球與桌球活動成果展現，深化自我覺察與關係建立之學習反思。",
+    summary: "於羽球實作 II 後接續舉辦，進行羽球與桌球活動成果展現，深化自我覺察與關係建立之學習反思。",
+    groups: [
+      {
+        photos: [
+          ...photos("1127-share", 1, 3, "社群成員成果發表大合照"),
+          ...photos("1127-share", 4, 11, "成果發表頒獎與夥伴互贈禮物"),
+          ...photos("1127-share", 12, 13, "雙打賽優勝隊伍手持獎狀合影"),
+          { src: "/1127-share-photo14.jpg", alt: "成果發表心得分享" },
+        ],
+      },
+    ],
   },
 ];
